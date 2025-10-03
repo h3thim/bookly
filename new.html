@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minimal One-Page</title>
+  <meta name="description" content="A clean, minimalist one-page canvas for your design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">YourBrand</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Less, but better.</h1>
+      <p>A minimalist starting point you can shape to your style.</p>
+      <div class="cta-group">
+        <a class="btn primary" href="#work">Explore</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p>Use this section to describe yourself or your project. Keep it short and meaningful.</p>
+    </section>
+
+    <section class="work" id="work">
+      <h2>Selected Work</h2>
+      <div class="grid">
+        <figure class="card">
+          <img src="e.jpg" alt="Project 1">
+          <figcaption>Project One</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="f.jpg" alt="Project 2">
+          <figcaption>Project Two</figcaption>
+        </figure>
+        <figure class="card placeholder">
+          <div class="placeholder-box"></div>
+          <figcaption>New Project</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <form class="contact-form" aria-label="Contact form" onsubmit="event.preventDefault()">
+        <input type="text" name="name" placeholder="Your name" aria-label="Your name">
+        <input type="email" name="email" placeholder="Email" aria-label="Email">
+        <textarea name="message" placeholder="Message" rows="4" aria-label="Message"></textarea>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+      <p class="note">Form is static. Connect your backend or service to make it work.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
